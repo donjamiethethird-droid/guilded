@@ -1,0 +1,15 @@
+{
+  "name": "guilded-mock-api",
+  "version": "0.1.0",
+  "description": "Lightweight mock of Guilded HTTP APIs for local development",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "socket.io": "^4.8.3"
+  }
+}
